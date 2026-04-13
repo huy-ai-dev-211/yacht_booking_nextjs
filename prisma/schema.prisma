@@ -1,0 +1,119 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+datasource db {
+  provider     = "mysql"
+  url          = env("DATABASE_URL_MYSQL")
+  relationMode = "prisma"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Cars {
+  id              String @id @default(cuid())
+  carNiceName     String
+  carVinNumber    String
+  dateAddedToCB   String
+  carMake         String
+  currentAmtOfGas String
+  img             String @default("")
+}
+
+model Employees {
+  id             String   @id @default(cuid())
+  organizationID String   @default("")
+  employeeId     String   @unique @default(cuid())
+  employeeName   String
+  dateHired      DateTime @default(now())
+  dateAddedToCB  DateTime @default(now())
+  eligibleRoutes Json
+  img            String   @default("")
+}
+
+model IncomingTexts {
+  id                  String   @id @default(cuid())
+  dateSent            String
+  dateTimeOfGasBuying String
+  amtOfGasPurchased   String
+  gasTankAfterFilling String
+  dateAddedToCB       DateTime @default(now())
+  From                String
+  Body                String
+  MediaUrl            String
+  img                 String   @default("")
+  TruckID             String?
+
+  @@index([TruckID])
+}
+
+model Receipts {
+  id                  String   @id @default(cuid())
+  dateSent            String
+  dateOfPurchase      String
+  employeeName        String
+  employeeId          String
+  typeOfPurchase      String
+  amtPurchased        Int
+  gasTankAfterFilling String?
+  dateAddedToCB       DateTime @default(now())
+
+  route   String
+  vehicle String
+  img     String @default("")
+}
+
+model Routes {
+  id                    String   @id @default(cuid())
+  routeNiceName         String
+  organizationID        String   @default("")
+  routeIDFromPostOffice String
+  assocTrucks           String
+  dateRouteAcquired     DateTime @default(now())
+  dateAddedToCB         DateTime @default(now())
+  currentTruckForRoute  String   @default("0")
+  allocatedShifts       Json     @default("{}")
+  img                   String   @default("")
+}
+
+model StripeCustomer {
+  id               String   @id @default(uuid())
+  userId           String   @unique
+  stripeCustomerId String   @unique
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+}
+
+model Transactions {
+  amt            Int
+  Num            Int
+  Payee          String
+  category       String
+  dateAddedToCB  DateTime @default(now())
+  dateOfPurchase String
+  id             String   @id @default(cuid())
+  Memo           String
+  C              String
+  Balance        Int
+}
+
+model Trucks {
+  id               String   @id @default(cuid())
+  truckNiceName    String
+  dateAddedToCB    DateTime @default(now())
+  vinNumberOfTruck String
+  truckMake        String
+  currentAmtOfGas  String   @default("0")
+  img              String   @default("")
+}
+
+model WorkTime {
+  id                    String   @id @default(uuid())
+  dateScheduled         DateTime @default(now())
+  dateAddedToCB         DateTime @default(now())
+  routeIDFromPostOffice String
+  employeesWorkingInfo  Json     @default("{}")
+  summary               Json?    @default("{}")
+  organizationID        String   @default("defaultValue")
+}

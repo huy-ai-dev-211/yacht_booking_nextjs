@@ -1,0 +1,64 @@
+[
+    {
+      "id": "clr88h7cq0000n0p1uus2q1an",
+      "routeNiceName": "Pleasant Plains",
+      "routeIDFromPostOffice": "626L4",
+      "routeIDRandomGen": "defaultValue",
+      "employeesWorkingInfo": {
+        "0": {
+          "shiftsWorking": {
+            "midMorning": true,
+            "earlyMorning": true
+          },
+          "selectedEmployeeID": "clqfmtb8t0002in5sw7aueukt",
+          "selectedEmployeeName": "DJ Chavours"
+        },
+        "1": {
+          "shiftsWorking": {
+            "midDay": true
+          },
+          "selectedEmployeeID": "clqfo9uv70007in5sevet2fcc",
+          "selectedEmployeeName": "Ron S"
+        }
+      },
+      "organization": "",
+      "organizationID": "defaultValue",
+      "dateScheduled": "2024-01-13T21:31:48.301Z",
+      "earlyMorning": false,
+      "midMorning": false,
+      "midDay": false,
+      "afternoon": false,
+      "dateAddedToCB": "2024-01-10T20:28:58.105Z"
+    },
+    {
+      "id": "uui787667iukhuiiig",
+      "routeNiceName": "626L4",
+      "routeIDFromPostOffice": "626L4",
+      "routeIDRandomGen": "",
+      "employeesWorkingInfo": {
+        "0": {
+          "shiftsWorking": {
+            "midMorning": true,
+            "earlyMorning": true
+          },
+          "selectedEmployeeID": "clqfmtb8t0002in5sw7aueukt",
+          "selectedEmployeeName": "DJ Chavours"
+        },
+        "1": {
+          "shiftsWorking": {
+            "midDay": true
+          },
+          "selectedEmployeeID": "clqfo9uv70007in5sevet2fcc",
+          "selectedEmployeeName": "Ron S"
+        }
+      },
+      "organization": "",
+      "organizationID": "defaultValue",
+      "dateScheduled": "2024-01-11T21:31:48.301Z",
+      "earlyMorning": false,
+      "midMorning": true,
+      "midDay": true,
+      "afternoon": false,
+      "dateAddedToCB": "2024-01-09T21:32:32.982Z"
+    }
+  ]

@@ -1,0 +1,24 @@
+{
+    "allocatedShifts": {
+        "earlyMorning": {
+            "end": "0500",
+            "start": "0200",
+            "active": 1
+        },
+        "midMorning": {
+            "end": "0800",
+            "start": "0500",
+            "active": 1
+        },
+        "midDay": {
+            "end": "1330",
+            "start": "1030",
+            "active": 1
+        },
+        "afternoon": {
+            "end": "1830",
+            "start": "1500",
+            "active": 1
+        }
+    }
+}

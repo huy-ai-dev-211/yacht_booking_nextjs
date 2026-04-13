@@ -1,0 +1,117 @@
+[
+    {
+        "routeNiceName": "Route B",
+        "routeIDFromPostOffice": "54321",
+        "routeIDRandomGen": "defaultValue",
+        "employeesWorkingInfo": {
+            "employee1": {
+                "name": "Alice Johnson",
+                "position": "Delivery Driver",
+                "hoursWorked": 7
+            },
+            "employee2": {
+                "name": "Bob Anderson",
+                "position": "Assistant",
+                "hoursWorked": 5
+            },
+            "employee3": {
+                "name": "Emily Davis",
+                "position": "Assistant",
+                "hoursWorked": 6
+            }
+        },
+        "summary": {
+            "totalHoursWorked": 18,
+            "averageHoursPerEmployee": 6
+        },
+        "organization": "Fast Delivery Co.",
+        "organizationID": "FDC002",
+        "dateScheduled": "2024-04-12T08:00:00Z",
+        "dateAddedToCB": "2024-04-12T08:00:00Z"
+    },
+    {
+        "routeNiceName": "Route A",
+        "routeIDFromPostOffice": "12345",
+        "routeIDRandomGen": "defaultValue",
+        "employeesWorkingInfo": {
+            "employee1": {
+                "name": "John Doe",
+                "position": "Delivery Driver",
+                "hoursWorked": 8
+            },
+            "employee2": {
+                "name": "Jane Smith",
+                "position": "Assistant",
+                "hoursWorked": 6
+            }
+        },
+        "summary": {
+            "totalHoursWorked": 14,
+            "averageHoursPerEmployee": 7
+        },
+        "organization": "Delivery Services Inc.",
+        "organizationID": "DSI001",
+        "dateScheduled": "2024-04-12T12:00:00Z",
+        "dateAddedToCB": "2024-04-12T12:00:00Z"
+    },
+    {
+        "routeNiceName": "Route C",
+        "routeIDFromPostOffice": "98765",
+        "routeIDRandomGen": "defaultValue",
+        "employeesWorkingInfo": {
+            "employee1": {
+                "name": "Michael Lee",
+                "position": "Delivery Driver",
+                "hoursWorked": 8
+            },
+            "employee2": {
+                "name": "Sara Martinez",
+                "position": "Assistant",
+                "hoursWorked": 7
+            }
+        },
+        "summary": {
+            "totalHoursWorked": 15,
+            "averageHoursPerEmployee": 7.5
+        },
+        "organization": "Express Couriers Ltd.",
+        "organizationID": "ECL003",
+        "dateScheduled": "2024-04-12T09:00:00Z",
+        "dateAddedToCB": "2024-04-12T09:00:00Z"
+    },
+    {
+        "routeNiceName": "Route D",
+        "routeIDFromPostOffice": "24680",
+        "routeIDRandomGen": "defaultValue",
+        "employeesWorkingInfo": {
+            "employee1": {
+                "name": "Alexandra Brown",
+                "position": "Delivery Driver",
+                "hoursWorked": 6
+            },
+            "employee2": {
+                "name": "Christopher Wilson",
+                "position": "Assistant",
+                "hoursWorked": 5
+            },
+            "employee3": {
+                "name": "Ella Thompson",
+                "position": "Assistant",
+                "hoursWorked": 6
+            },
+            "employee4": {
+                "name": "Matthew Garcia",
+                "position": "Assistant",
+                "hoursWorked": 7
+            }
+        },
+        "summary": {
+            "totalHoursWorked": 24,
+            "averageHoursPerEmployee": 6
+        },
+        "organization": "Swift Delivery Services",
+        "organizationID": "SDS004",
+        "dateScheduled": "2024-04-12T10:00:00Z",
+        "dateAddedToCB": "2024-04-12T10:00:00Z"
+    }
+]

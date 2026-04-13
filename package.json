@@ -1,0 +1,72 @@
+{
+  "private": true,
+  "packageManager": "pnpm@8.2.0",
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "lint": "next lint",
+    "lint-staged": "lint-staged",
+    "prettier": "prettier --write --ignore-unknown .",
+    "prettier:check": "prettier --check --ignore-unknown .",
+    "start": "next start",
+    "test": "yarn prettier:check && yarn lint",
+    "postinstall": "prisma generate"
+  },
+  "git": {
+    "pre-commit": "lint-staged"
+  },
+  "lint-staged": {
+    "*": "prettier --write --ignore-unknown"
+  },
+  "dependencies": {
+    "@clerk/backend": "^0.38.2",
+    "@clerk/nextjs": "^4.29.5",
+    "@clerk/themes": "1.7.11",
+    "@headlessui/react": "1.7.17",
+    "@heroicons/react": "1.0.6",
+    "@prisma/client": "^5.6.0",
+    "@types/react-inner-image-zoom": "^3.0.3",
+    "@uploadthing/react": "^6.2.4",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.0",
+    "date-fns": "2.29.3",
+    "dinero.js": "2.0.0-alpha.8",
+    "install": "^0.13.0",
+    "lucide-react": "^0.344.0",
+    "ms": "3.0.0-canary.1",
+    "next": "14.0.3-canary.7",
+    "pdf-lib": "^1.17.1",
+    "prisma": "^5.6.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-inner-image-zoom": "^3.0.2",
+    "react-textarea-autosize": "^8.5.3",
+    "server-only": "0.0.1",
+    "styled-components": "6.0.0-beta.2",
+    "svix": "1.21.0",
+    "swiper": "^11.0.4",
+    "tailwind-merge": "^2.2.1",
+    "tailwindcss-animate": "^1.0.7",
+    "uploadthing": "^6.4.1",
+    "use-count-up": "3.0.1",
+    "vercel": "30.2.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/forms": "0.5.3",
+    "@tailwindcss/typography": "0.5.9",
+    "@types/ms": "0.7.31",
+    "@types/node": "18.11.17",
+    "@types/react": "18.0.26",
+    "@types/react-dom": "18.0.9",
+    "@vercel/git-hooks": "1.0.0",
+    "autoprefixer": "10.4.13",
+    "eslint": "8.30.0",
+    "eslint-config-next": "13.1.0",
+    "lint-staged": "13.1.0",
+    "postcss": "8.4.20",
+    "prettier": "2.8.1",
+    "prettier-plugin-tailwindcss": "0.2.1",
+    "tailwindcss": "3.3.1",
+    "typescript": "4.9.4"
+  }
+}

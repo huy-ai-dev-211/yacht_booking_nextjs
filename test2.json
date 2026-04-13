@@ -1,0 +1,167 @@
+{
+    "isLoaded": true,
+    "isSignedIn": true,
+    "user": {
+      "pathRoot": "/me",
+      "id": "user_2TfJ2PZnKSp6eVqDLUh3zIbZw0w",
+      "externalId": null,
+      "username": null,
+      "emailAddresses": [
+        {
+          "pathRoot": "/me/email_addresses",
+          "emailAddress": "dchavours@gmail.com",
+          "linkedTo": [
+            {
+              "pathRoot": "",
+              "id": "idn_2TfJ2Gx3sBaQAxz8WFUaflPHDog",
+              "type": "oauth_google"
+            }
+          ],
+          "id": "idn_2TfJ2Fc4aUqxGGVd3Vk66sfvcd5",
+          "verification": {
+            "pathRoot": "",
+            "status": "verified",
+            "strategy": "from_oauth_google",
+            "nonce": null,
+            "externalVerificationRedirectURL": null,
+            "attempts": null,
+            "expireAt": "2024-03-22T19:32:58.645Z",
+            "error": null
+          }
+        }
+      ],
+      "phoneNumbers": [],
+      "web3Wallets": [],
+      "externalAccounts": [
+        {
+          "pathRoot": "/me/external_accounts",
+          "providerUserId": "107393435395296604047",
+          "emailAddress": "dchavours@gmail.com",
+          "approvedScopes": "email https://www.googleapis.com/auth/userinfo.email https://www.googleapis.com/auth/userinfo.profile openid profile",
+          "firstName": "Dennis",
+          "lastName": "C",
+          "imageUrl": "https://img.clerk.com/eyJ0eXBlIjoicHJveHkiLCJzcmMiOiJodHRwczovL2xoMy5nb29nbGV1c2VyY29udGVudC5jb20vYS9BQ2c4b2NLWnBCSFI3OG4xdXR6czYxZHB0Y2VPRmlqdF9ldmZVZDNUU2lxbmYxOFM5Zz1zMTAwMC1jIiwicyI6ImtYWlU4QzFpTDlUcTR6ZnRYbVFIQTVyUHlVeFowb3JHYTJ1V2o5c2t6eGsifQ",
+          "username": "",
+          "publicMetadata": {},
+          "label": null,
+          "verification": {
+            "pathRoot": "",
+            "status": "verified",
+            "strategy": "oauth_google",
+            "nonce": null,
+            "externalVerificationRedirectURL": null,
+            "attempts": null,
+            "expireAt": "2023-08-07T17:16:28.344Z",
+            "error": null
+          },
+          "id": "eac_2TfJ2FfsWKovIhiSCDIvDQx5n9t",
+          "identificationId": "idn_2TfJ2Gx3sBaQAxz8WFUaflPHDog",
+          "provider": "google"
+        }
+      ],
+      "samlAccounts": [],
+      "organizationMemberships": [
+        {
+          "pathRoot": "",
+          "publicMetadata": {},
+          "permissions": [
+            "org:sys_profile:delete",
+            "org:sys_memberships:read",
+            "org:sys_memberships:manage",
+            "org:sys_domains:read",
+            "org:sys_domains:manage",
+            "org:sys_profile:manage"
+          ],
+          "id": "orgmem_2XzUn6eM5D0S7U3O4NxbtgqFyrA",
+          "organization": {
+            "pathRoot": "/organizations",
+            "publicMetadata": {},
+            "membersCount": 2,
+            "pendingInvitationsCount": 0,
+            "id": "org_2XdJDrcXwUlp9jpQucq2YpmwzIA",
+            "name": "Chavours Trucking",
+            "slug": "chavours-trucking",
+            "imageUrl": "https://img.clerk.com/eyJ0eXBlIjoiZGVmYXVsdCIsImlpZCI6Imluc18yVGZJaUIyekRFN2pyeURvVWtoWTF3OFN4cWgiLCJyaWQiOiJvcmdfMlhkSkRyY1h3VWxwOWpwUXVjcTJZcG13eklBIiwiaW5pdGlhbHMiOiJDIn0",
+            "hasImage": false,
+            "maxAllowedMemberships": 3,
+            "adminDeleteEnabled": true,
+            "createdAt": "2023-11-02T19:21:46.640Z",
+            "updatedAt": "2024-03-22T19:11:28.704Z"
+          },
+          "role": "admin",
+          "createdAt": "2023-11-10T15:52:45.330Z",
+          "updatedAt": "2023-11-10T15:52:45.330Z"
+        },
+        {
+          "pathRoot": "",
+          "publicMetadata": {},
+          "permissions": [
+            "org:sys_memberships:read"
+          ],
+          "id": "orgmem_2XzUmhGuhyA9TKQiQqDhsKAX6QJ",
+          "organization": {
+            "pathRoot": "/organizations",
+            "publicMetadata": {},
+            "membersCount": 2,
+            "pendingInvitationsCount": 1,
+            "id": "org_2XdJNNMxwrb9U10cN2Gdjea942R",
+            "name": "Manna Trucking",
+            "slug": "manna-trucking",
+            "imageUrl": "https://img.clerk.com/eyJ0eXBlIjoiZGVmYXVsdCIsImlpZCI6Imluc18yVGZJaUIyekRFN2pyeURvVWtoWTF3OFN4cWgiLCJyaWQiOiJvcmdfMlhkSk5OTXh3cmI5VTEwY04yR2RqZWE5NDJSIiwiaW5pdGlhbHMiOiJNIn0",
+            "hasImage": false,
+            "maxAllowedMemberships": 3,
+            "adminDeleteEnabled": true,
+            "createdAt": "2023-11-02T19:23:02.978Z",
+            "updatedAt": "2024-03-01T19:27:51.275Z"
+          },
+          "role": "basic_member",
+          "createdAt": "2023-11-10T15:52:42.065Z",
+          "updatedAt": "2023-11-10T15:52:42.065Z"
+        }
+      ],
+      "passwordEnabled": false,
+      "firstName": "Dennis",
+      "lastName": "C",
+      "fullName": "Dennis C",
+      "primaryEmailAddressId": "idn_2TfJ2Fc4aUqxGGVd3Vk66sfvcd5",
+      "primaryEmailAddress": {
+        "pathRoot": "/me/email_addresses",
+        "emailAddress": "dchavours@gmail.com",
+        "linkedTo": [
+          {
+            "pathRoot": "",
+            "id": "idn_2TfJ2Gx3sBaQAxz8WFUaflPHDog",
+            "type": "oauth_google"
+          }
+        ],
+        "id": "idn_2TfJ2Fc4aUqxGGVd3Vk66sfvcd5",
+        "verification": {
+          "pathRoot": "",
+          "status": "verified",
+          "strategy": "from_oauth_google",
+          "nonce": null,
+          "externalVerificationRedirectURL": null,
+          "attempts": null,
+          "expireAt": "2024-03-22T19:32:58.645Z",
+          "error": null
+        }
+      },
+      "primaryPhoneNumberId": null,
+      "primaryPhoneNumber": null,
+      "primaryWeb3WalletId": null,
+      "primaryWeb3Wallet": null,
+      "imageUrl": "https://img.clerk.com/eyJ0eXBlIjoicHJveHkiLCJzcmMiOiJodHRwczovL2ltYWdlcy5jbGVyay5kZXYvb2F1dGhfZ29vZ2xlL2ltZ18yVGZKMlZuR3dmbURMcmxMZ3Z4ZGZVUmE0MXMuanBlZyJ9",
+      "hasImage": true,
+      "twoFactorEnabled": false,
+      "totpEnabled": false,
+      "backupCodeEnabled": false,
+      "publicMetadata": {},
+      "unsafeMetadata": {},
+      "createOrganizationEnabled": true,
+      "deleteSelfEnabled": true,
+      "lastSignInAt": "2024-03-22T19:10:30.406Z",
+      "updatedAt": "2024-03-22T19:10:30.445Z",
+      "createdAt": "2023-08-07T17:06:33.436Z",
+      "cachedSessionsWithActivities": null
+    }
+  }

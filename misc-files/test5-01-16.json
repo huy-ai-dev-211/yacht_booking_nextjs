@@ -1,0 +1,18 @@
+{
+    "0": {
+        "shiftsWorking": {
+            "afternoon": true,
+            "midMorning": true,
+            "earlyMorning": true
+        },
+        "selectedEmployeeID": "clqfmtb8t0002in5sw7aueukt",
+        "selectedEmployeeName": "DJ Chavours"
+    },
+    "1": {
+        "shiftsWorking": {
+            "midDay": true
+        },
+        "selectedEmployeeID": "clqfo9uv70007in5sevet2fcc",
+        "selectedEmployeeName": "Ron S"
+    }
+}
